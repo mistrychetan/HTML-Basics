@@ -1,0 +1,23 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: silver
+}
+.container{
+    width:100%;
+}
+.main-block{
+    padding: 40px;
+}
+
+.child-block ul{
+    margin: 0;
+    padding: 0;
+}
+.child-block ul li{
+    list-style: url("star.png");
+    font-size: 1rem;
+    color: #000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

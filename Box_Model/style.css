@@ -1,0 +1,29 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: silver;
+}
+.container{
+    width:100%;
+}
+.main-parent{
+    width:20rem;
+    height: 10rem;
+    background-color: aqua;
+    color: #000;
+    padding:40px;
+    /* border-top: 10px solid green;
+    border-bottom: 10px solid green; */
+    border:10px solid green;
+    margin: 20px;
+    border-radius: 20px;
+    margin: 50px auto;
+    
+}
+.main-parent .child{
+    background-color: black;
+    padding: 20px;
+    margin:  1rem 0;
+    color: #fff;
+}

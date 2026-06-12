@@ -1,0 +1,60 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: silver;
+}
+.container{
+    width:100%;
+}
+.main-block{   
+    padding:40px;        
+}
+/* .main-block h1:hover{
+    background-color: red;
+    color: #fff;
+}
+.main-block .child-block a:hover{
+    color: red;
+}
+.main-block .child-block a:focus{
+    color: blue;
+}
+.main-block .child-block a:active{
+    color: #fff;
+    background: pink;
+}
+.main-block .child-block a:visited{
+    color: yellow;
+    background: black;
+} */
+
+
+.child-wrap .child-box{
+    background: black;
+    margin-bottom: 5px;
+    border: 2px solid #000;
+    padding: 10px 50px;
+    color: red;
+    font-size: 20px;
+    font-weight: 700;
+    position: relative;
+}
+.child-wrap .child-box:first-child{
+    background-color: brown;
+}
+.child-wrap .child-box:last-child{
+    background: violet;
+}
+.child-wrap .child-box:not(:nth-child(3)){
+    background: yellow;
+}
+.child-wrap .child-box:before{
+    background-color: cadetblue;
+    width: 10px;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    content: "";
+    top: 0;
+}

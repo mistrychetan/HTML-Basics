@@ -1,0 +1,36 @@
+body{
+    padding: 0;
+    margin: 0;box-sizing: border-box;
+}
+.container{
+    
+    width:100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.main-parent .header{
+    width:100%;
+    height: 50px;
+    background-color: red;
+}
+.main-parent .content{
+     width:100%;
+    background: white;
+    height: 10000px;
+    text-align: center;
+    padding: 20px;
+}
+.main-parent .content .box{
+    width: 20%;
+    height: 200px;
+    background: green;
+    position: sticky;
+    top: 10px;
+}
+
+.main-parent .footer{
+     width:100%;
+    background: blue;
+    height: 50px;
+}

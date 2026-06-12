@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{padding: 0; margin: 0;box-sizing: border-box;font-family: "Open Sans", sans-serif;font-size: 16px;}
+a{text-decoration: none;outline: none;transition: 0.5s all ease-in-out;}
+a:hover, a:focus{outline: none;}
+figure{padding: 0;margin: 0;}
+h1{font-size: 40px;font-family: "Open Sans", sans-serif;font-weight: 500;color: #172426;margin: 0 0 25px;}
+p{padding-bottom: 25px;}
+header{width: 100%;}
+.blue-strip{height: 32px; background: #023b6d;}
+.green-strip{height: 40px; background: #09947d;}
+.container{ width:100%;max-width: 1340px;padding: 0 15px;margin: 0 auto;}
+.header-main {padding: 10px 0;display: flex;align-items: center;}
+.header-main .logo{ width: 20%;}
+.header-main .logo a{font-size: 30px;color: #172624;font-weight: 900;font-family: "Open Sans", sans-serif;}
+.header-main .logo figure{margin:0;padding: 0; max-width: 150px;width: 100%;}
+.header-main .logo figure img{margin:0;padding: 0;width: 100%; height: 100%;}
+.navigation{width:80%}
+.navigation ul{display: flex; flex-wrap: wrap; align-items:center;justify-content: flex-end;margin: 0;padding: 0;}
+.navigation ul li{ color: #172426;margin: 0 5px;list-style: none;font-size: 15px;font-weight: 500;font-family: "Open Sans", sans-serif;}
+.navigation ul li a{color: #172426;text-decoration: none;  font-family: "Open Sans", sans-serif;font-weight: 500;padding: 18px 10px;}
+.navigation ul li a:hover{color: #09947d;}
+.navigation ul li:last-child{margin-right: 0;}
+.navigation ul li.active a{color:#09947d;}
+.header-main .user-nav{width:20%}
+.user-nav ul{display: flex; flex-wrap: wrap; align-items:center;justify-content: flex-end;}
+.user-nav ul li{ color: #172426;margin: 0 10px;list-style: none;font-size: 16px;}
+.user-nav ul li a{color: #172426;}
+.user-nav ul li figure{width: 20px;height: 20px;}
+.user-nav ul li figure img{width: 100%;height: 100%;}
+
+.btn{padding: 16px 40px;font-family: "Open Sans", sans-serif;font-weight: 500;font-size: 16px;}
+.btn-primary{background: #09947d;color: #fff;border-radius: 5px;}
+.btn-link{background: transparent;color: #172426;border-radius: 5px;padding: 0;margin: 0;display: inline-block;vertical-align: middle;position: relative;padding-left: 35px;}
+.btn-link i{font-size: 24px;margin-right: 5px;color: #09947d;transition: 0.5s all ease-in-out;position: absolute;left: 0;top:50%;transform: translateY(-50%);}
+.btn-link:hover{color: #09947d;}
+.btn-link:hover i{font-size: 26px;}
+
+.hero-block{position: relative;padding: 80px 0;    background: linear-gradient(135deg, var(--surface-color) 0%,  color-mix(in srgb, var(--accent-color), transparent 95%) 100%);}
+.hero-block .hero-wrap{display: flex;flex-wrap: wrap;align-items: center;}
+.hero-block .hero-content{width: 50%;}
+.hero-block .hero-content-inner{max-width: 635px;width: 100%;padding-right: 50px;}
+.hero-block .hero-content-inner .btn-wrap .btn{margin-right: 25px;}
+.hero-block .hero-content-inner .btn-wrap .btn:last-child{margin-right: 0;}
+.hero-block .hero-content h1{color: #172624;font-family: "Open Sans", sans-serif;font-weight: 700;}
+.hero-block .hero-content p{font-family: "Open Sans", sans-serif;font-weight: 400;}
+.hero-block .hero-thumb{width: 50%;}
+.hero-block .hero-thumb figure{height: 425px;border-radius: 20px;}
+.hero-block .hero-thumb figure img{width: 100%;height: 100%;object-fit: cover;border-radius: 20px;}

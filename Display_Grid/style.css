@@ -1,0 +1,12 @@
+.container{max-width: 1200px;padding: 0 30px;margin: 0 auto;}
+.grid-wrap{background: #363b48;}
+.grid-box{background-color: silver;padding: 50px 0;}
+.grid-wrap{padding: 50px 0;}
+.grid-boxes{display: grid; grid-template-columns: 200px 1fr 1fr;grid-template-rows: 80px 180px 180px 90px;gap: 16px;}
+.grid-boxes .box{background: red;border:5px solid #171717;color: #fff; border-radius: 5px;text-align: center;font-size: 18px;font-weight: 700;padding: 10px 15px;display: flex;align-items: center;justify-content: center;}
+.box:nth-child(1) {grid-column:1/4; background: linear-gradient(90deg, #6d57d9, #8c7ae6);}
+.box:nth-child(2) {grid-column: 1;grid-row: 2/4;background: #42c7c2;}
+.box:nth-child(3) {grid-column: 2/4;grid-row: 2/3;background: linear-gradient(90deg, #5f55d6, #2ea8f0);}
+.box:nth-child(4) {grid-column: 2; grid-row: 3/4; background: linear-gradient(90deg, #5f55d6, #2ea8f0);}
+.box:nth-child(5) { grid-column: 3;grid-row: 3/4; background: linear-gradient(90deg, #5f55d6, #2ea8f0);}
+.box:nth-child(6) { grid-column: 1/4;background: linear-gradient(90deg, #6d57d9, #8c7ae6);}
